@@ -1,0 +1,9 @@
+# For the Canvas API
+canvasapi
+
+# For loading your API keys from the .env file
+python-dotenv
+
+# For the AI models (add the one you plan to use)
+openai
+google-generativeai

@@ -1,0 +1,29 @@
+{
+  "name": "Canvas Agent Dev Container",
+
+  // Tells VS Code to build the container from our Dockerfile
+  "build": {
+    "dockerfile": "../Dockerfile"
+  },
+
+  // This tells VS Code which folder to open *inside* the container
+  "workspaceFolder": "/app",
+
+  // These are VS Code extensions you want installed
+  // *inside* the container for your Python development
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "ms-python.vscode-pylance"
+      ]
+    }
+  },
+
+  // This maps your local .env file into the container.
+  // This is the *only* file we map directly, so your
+  // secrets are available but not part of the container image.
+  "mounts": [
+    "source=${localWorkspaceFolder}/.env,target=/app/.env,type=bind,consistency=cached"
+  ]
+}

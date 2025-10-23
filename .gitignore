@@ -1,0 +1,12 @@
+# Ignore the secrets file
+.env
+
+# Ignore VS Code local settings
+.vscode/
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
+
+# Ignore any local virtual environment
+.venv/
